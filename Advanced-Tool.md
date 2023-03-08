@@ -1,7 +1,8 @@
 # Overview
 
-Advanced Tool - Advanced User
+Advanced Tool - Advanced User👩‍💻 👨‍💻
 
+MpoxRadar provides an interactive map and informative data to explore and understand current mpox data. It builds on top of [MpoxSonar](https://github.com/rki-mf1/Mpoxsonar) and integrates closely with many reliable python libraries and data structures. MpoxSonar is an extension of Covsonar (the database-driven system for handling genomic sequences of SARS-CoV-2 and screening genomic profiles, developed at the RKI (https://github.com/rki-mf1/covsonar)) that adds support for multiple genome references and quick processing with MariaDB. **MpoxRadar provides the feature to interact with MpoxSonar for a specific type of query.**
 
 # Getting started
 
@@ -15,40 +16,44 @@ Advanced Tool - Advanced User
 |<kbd><img src="https://user-images.githubusercontent.com/8342780/223691224-913de151-3d53-44e5-ada6-20317e79391d.png" width="800" height="300"></kbd>|
 |-|
 
-* A.
+* A. Type the query command in the input field.
 
-* B.
+* B. Syntax validator checks for mistakes and errors
 
 |<kbd><img src="https://user-images.githubusercontent.com/8342780/223694535-384e8699-52ae-4bfb-928b-ea76896ffb3b.png" width="300" height="200"></kbd>|
 |-|
 
-* C.
+* C. Click submit button to send the query
 
 -------
 
-**Note: **
+**Note: User can find more example queries with tooltips at "example command tab".**
 
 |<kbd><img  src="https://user-images.githubusercontent.com/8342780/223692418-bf9f31e5-a38a-4b90-88c2-35a003a35ec1.png" width="700" height="300"></kbd>|
 |-|
 
-
 ### 3. Once after clicking
+
+The loading screen indicates that the query is currently processing and loading. 
 
 |<kbd><img src="https://user-images.githubusercontent.com/8342780/223695807-1971e8b3-3064-4a97-a722-8abd64d9441e.png" width="500" height="200"></kbd>|
 |-|
-
 
 ### 4. Table Output
 
 |<kbd><img src="https://user-images.githubusercontent.com/8342780/223696193-a9959403-45d3-4eb7-8341-39cd2e86e60d.png" width="800" height="500"></kbd>|
 |-|
 
+**Note:** User can click export button to download the result.
 
 ### 5. Map Output
 
-
 |<kbd><img src="https://user-images.githubusercontent.com/8342780/223696280-75ee03db-6543-4962-b35a-e211d0dddbc8.png" width="800" height="500"></kbd>|
 |-|
+
+* Map will be updated when the table result gets an update.
+* Map legends display mutations in accordance with their sizes.
+* For more flexibility in map rendering, some mutations with frequencies less than a certain number are filtered out (please download the full result from the table for downstream analysis).
 
 ## Example Use cases
 
