@@ -37,7 +37,7 @@ This can be done by unselecting all genes (click on the blue button next to "Sel
 |<kbd><img src="https://user-images.githubusercontent.com/11502220/224153553-aa7cf661-40e7-4d96-9ced-5fe01711b56d.png" width="300" height="200"></kbd>|
 |-|
 
-**Note: The filters take effect as soon as you press them. There is no need for a submission of the request in any form.**
+* Note: The filters take effect as soon as you press them. There is no need for a submission of the request in any form.
 -------
 
 **Note: User can find more example queries with tooltips at "example command tab".**
