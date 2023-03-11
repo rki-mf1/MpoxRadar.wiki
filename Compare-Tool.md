@@ -32,37 +32,30 @@ This can be done by unselecting all genes (click on the blue button next to "Sel
 
 * D. Choose which genes you want included. Here all are selected per default. If you want only one gene to look at, for example, the Gene "OPG210" with importance in the immune response (as mentioned in this paper: https://pubmed.ncbi.nlm.nih.gov/35906185/), we can unselect all genes, by clicking on the blue button next to "Select All". Then you can press on the text field and type "OPG210" and click on the gene.
 
-|<kbd><img src="https://user-images.githubusercontent.com/11502220/224153553-aa7cf661-40e7-4d96-9ced-5fe01711b56d.png" width="300" height="200"></kbd>|
-|-|
+![image](https://user-images.githubusercontent.com/11502220/224512541-4e0ba18c-b215-4963-aff7-f488e59fadae.png)
 
-**Note: The filters take effect as soon as you press them. There is no need for a submission of the request in any form.
+![image](https://user-images.githubusercontent.com/11502220/224512554-1154ec9c-f2ce-4bbf-9f28-339ec9705f2c.png)
+
 -------
 
-**Note: User can find more example queries with tooltips at "example command tab".**
-
-|<kbd><img  src="https://user-images.githubusercontent.com/8342780/223692418-bf9f31e5-a38a-4b90-88c2-35a003a35ec1.png" width="700" height="300"></kbd>|
-|-|
-
-### 3. Once after clicking
+### 3. Submit request
 
 The loading screen indicates that the query is currently processing and loading. 
 
 |<kbd><img src="https://user-images.githubusercontent.com/8342780/223695807-1971e8b3-3064-4a97-a722-8abd64d9441e.png" width="500" height="200"></kbd>|
 |-|
 
-### 4. Table Output
-
-|<kbd><img src="https://user-images.githubusercontent.com/8342780/223696193-a9959403-45d3-4eb7-8341-39cd2e86e60d.png" width="800" height="500"></kbd>|
-|-|
+### 4. Output Section
+![image](https://user-images.githubusercontent.com/11502220/224512596-cd3b4992-75cc-4abd-8aef-6113e1d88370.png)
 
 **Note:** User can click export button to download the result.
 
-### 5. Map Output
+### 5. Mutation lists
+The amino acid mutations unique to the each selection as well as the mutations in common are listed here. Users can further filter these here as well.
 
-|<kbd><img src="https://user-images.githubusercontent.com/8342780/223696280-75ee03db-6543-4962-b35a-e211d0dddbc8.png" width="800" height="500"></kbd>|
-|-|
+### 6. Overview table
+An overview table of counts unique to the each selection as well as the mutations in common is shown here to provide the user with a quick overview of the results without the need to download the three tables.
 
-* Map will be updated when the table result gets an update.
-* Map legends display mutations in accordance with their sizes.
-* For more flexibility in map rendering, some mutations with frequencies less than a certain number are filtered out (please download the full result from the table for downstream analysis).
+### 7. Result tables
+The three data subsets are shown at the bottom and are available for download.
 
