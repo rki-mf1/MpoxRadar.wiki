@@ -53,7 +53,7 @@ The loading screen indicates that the query is currently processing and loading.
 
 ### 4. Map Output
 
-|<kbd><img src="https://user-images.githubusercontent.com/8342780/223696280-75ee03db-6543-4962-b35a-e211d0dddbc8.png" width="800" height="500"></kbd>|
+|<kbd><img src="https://user-images.githubusercontent.com/11502220/224512829-af74fa52-ca78-47c2-994d-beafcc0af998.png" width="800" height="500"></kbd>|
 |-|
 
 * Map will be updated when the table result gets an update.
@@ -62,8 +62,7 @@ The loading screen indicates that the query is currently processing and loading.
 
 ### 5. Plots Output
 
-|<kbd><img src="https://user-images.githubusercontent.com/8342780/223696280-75ee03db-6543-4962-b35a-e211d0dddbc8.png" width="800" height="500"></kbd>|
-|-|
+![image](https://user-images.githubusercontent.com/11502220/224512815-ee0c3c52-446e-4fab-87bd-c277f0a8a089.png)
 
 * Map will be updated when the table result gets an update.
 * Map legends display mutations in accordance with their sizes.
