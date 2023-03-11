@@ -39,32 +39,19 @@ This can be done by unselecting all genes (click on the blue button next to "Sel
 * F. Choose amino acid mutations you want included in the output plots. Keep in mind that the resulting table includes all amino acid mutations in samples which have any of the mutations in them.
  In our example, we selected "".
 
-|<kbd><img src="https://user-images.githubusercontent.com/11502220/224153553-aa7cf661-40e7-4d96-9ced-5fe01711b56d.png" width="300" height="200"></kbd>|
-|-|
 
-* Note: The filters take effect as soon as you press them. There is no need for a submission of the request in any form.
+
 -------
 
-**Note: User can find more example queries with tooltips at "example command tab".**
+### 3. Loading results
 
-|<kbd><img  src="https://user-images.githubusercontent.com/8342780/223692418-bf9f31e5-a38a-4b90-88c2-35a003a35ec1.png" width="700" height="300"></kbd>|
-|-|
-
-### 3. Once after clicking
-
+* Note: The filters take effect as soon as you press them. There is no need for a submission of the request in any form.
 The loading screen indicates that the query is currently processing and loading. 
 
 |<kbd><img src="https://user-images.githubusercontent.com/8342780/223695807-1971e8b3-3064-4a97-a722-8abd64d9441e.png" width="500" height="200"></kbd>|
 |-|
 
-### 4. Table Output
-
-|<kbd><img src="https://user-images.githubusercontent.com/8342780/223696193-a9959403-45d3-4eb7-8341-39cd2e86e60d.png" width="800" height="500"></kbd>|
-|-|
-
-**Note:** User can click export button to download the result.
-
-### 5. Map Output
+### 4. Map Output
 
 |<kbd><img src="https://user-images.githubusercontent.com/8342780/223696280-75ee03db-6543-4962-b35a-e211d0dddbc8.png" width="800" height="500"></kbd>|
 |-|
@@ -72,4 +59,22 @@ The loading screen indicates that the query is currently processing and loading.
 * Map will be updated when the table result gets an update.
 * Map legends display mutations in accordance with their sizes.
 * For more flexibility in map rendering, some mutations with frequencies less than a certain number are filtered out (please download the full result from the table for downstream analysis).
+
+### 5. Plots Output
+
+|<kbd><img src="https://user-images.githubusercontent.com/8342780/223696280-75ee03db-6543-4962-b35a-e211d0dddbc8.png" width="800" height="500"></kbd>|
+|-|
+
+* Map will be updated when the table result gets an update.
+* Map legends display mutations in accordance with their sizes.
+* For more flexibility in map rendering, some mutations with frequencies less than a certain number are filtered out (please download the full result from the table for downstream analysis).
+
+### 6. Table Output
+
+|<kbd><img src="https://user-images.githubusercontent.com/8342780/223696193-a9959403-45d3-4eb7-8341-39cd2e86e60d.png" width="800" height="500"></kbd>|
+|-|
+
+**Note:** User can click export button to download the result.
+
+
 
