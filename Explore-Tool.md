@@ -32,7 +32,12 @@ This can be done by unselecting all genes (click on the blue button next to "Sel
 
 ![image](https://user-images.githubusercontent.com/11502220/224154136-4b111a29-c390-408c-9eeb-8867a2aea5cb.png)
 
-* D. Choose which genes you want included. Here all are selected per default. If you want only one gene to look at, for example, the Gene "OPG210" with importance in the immune response (as mentioned in this paper: https://pubmed.ncbi.nlm.nih.gov/35906185/), we can unselect all genes, by clicking on the blue button next to "Select All". Then you can press on the text field and type "OPG210" and click on the gene.
+* D. Choose the sequencing technologies you want the samples from. In our example, we selected all as per default.
+
+* E. Choose the countries you want the samples originating from. In our example, we selected all as per default.
+
+* F. Choose amino acid mutations you want included in the output plots. Keep in mind that the resulting table includes all amino acid mutations in samples which have any of the mutations in them.
+ In our example, we selected "".
 
 |<kbd><img src="https://user-images.githubusercontent.com/11502220/224153553-aa7cf661-40e7-4d96-9ced-5fe01711b56d.png" width="300" height="200"></kbd>|
 |-|
