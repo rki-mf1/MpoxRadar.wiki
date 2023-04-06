@@ -27,19 +27,23 @@ This is chosen by default, when you press on the tool page: https://mpoxradar.ne
 |<kbd><img src="https://user-images.githubusercontent.com/11502220/224292813-99843c91-9bd5-484f-8acf-e97648c7cb1f.png" width="200" height="200"></kbd>|
 |-|
 
-* C. Choose which genes you want included. Here all are selected per default. In our example, we are interested only in relevant genes for the APOBEC3A gene, namely "MPXV-UK_P2-076", ”MPXV-UK_P2-182”, ”MPXV-UK_P2-157”. (This is the subset used in the paper, there are definitely more relevant genes one could filter for.)
+* C. Choose which genes you want included. Here all are selected per default. In our example, we are interested only in relevant genes for the APOBEC3A gene, namely "MPXV-UK_P2-076", ”MPXV-UK_P2-182”, ”MPXV-UK_P2-157”, and "MPXV-UK_P2-133". (This is the subset used in the paper, there are definitely more relevant genes one could filter for.)
 This can be done by unselecting all genes (click on the blue button next to "Select All"). Then you can press on the text field and type "MPXV-UK_P2-076" and click on the gene, and continue searching for the other genes.
 
-![image](https://user-images.githubusercontent.com/11502220/224154136-4b111a29-c390-408c-9eeb-8867a2aea5cb.png)
+![Untitled Diagram drawio(1)](https://user-images.githubusercontent.com/11502220/230468379-924ad1d0-f299-4801-8067-3fe397960fd3.png)
 
 * D. Choose the sequencing technologies you want the samples from. In our example, we selected all as per default.
 
 * E. Choose the countries you want the samples originating from. In our example, we selected all as per default.
 
 * F. Choose amino acid mutations you want included in the output plots. Keep in mind that the resulting table includes all amino acid mutations in samples which have any of the mutations in them.
- In our example, we selected "".
+ In our example, for "MPXV-UK_P2-076" we selected "D88K", "S30F"; for ”MPXV-UK_P2-182” we selected "D1604K", "D209K", "M1741K", "P722F", "S532F"; for ”MPXV-UK_P2-157” we selected "H221F", "V65G", "S195F"; and for "MPXV-UK_P2-133" we selected "N98K", "S307F", "Q69P".
 
+![Untitled Diagram drawio(2)](https://user-images.githubusercontent.com/11502220/230471160-b5d4c608-d5f9-4288-aa9b-6e8846f01616.png)
 
+* G. Choose number of days plotted on the global map at one time. The start/ end time can be changed interactively underneath the plot in the results. This number here is to give in the number of days aggregated in one frame of the plot. We chose 300 days in our example.
+
+* H. Choose visualisation method with two options available: "Frequencies" showing how frequent a certain mutation is with different colours on the world map, and "Increase/decrease" showing the trend or slope of the changing trend of frequency of the mutations appearing in the countries for this period of time. In our example, we chose "Frequencies".
 
 -------
 
@@ -48,32 +52,31 @@ This can be done by unselecting all genes (click on the blue button next to "Sel
 * Note: The filters take effect as soon as you press them. There is no need for a submission of the request in any form.
 The loading screen indicates that the query is currently processing and loading. 
 
-|<kbd><img src="https://user-images.githubusercontent.com/8342780/223695807-1971e8b3-3064-4a97-a722-8abd64d9441e.png" width="500" height="200"></kbd>|
-|-|
-
 ### 4. Map Output
+![Untitled Diagram drawio(4)](https://user-images.githubusercontent.com/11502220/230475730-53c6f836-46c2-4e59-a3b5-5e182e9600b8.png)
 
-|<kbd><img src="https://user-images.githubusercontent.com/11502220/224512829-af74fa52-ca78-47c2-994d-beafcc0af998.png" width="800" height="500"></kbd>|
-|-|
+*  A. The legend is shown on the right side of the map. Furthermore, if you hover over the map or legend section, a list of options appear. These allow the users to download the plot in PNG format, or pan on the map, or select a box or lasso shape area, or zoom in or out of the map and also to reset all these settings back to normal state.
 
-* Map will be updated when the table result gets an update.
-* Map legends display mutations in accordance with their sizes.
-* For more flexibility in map rendering, some mutations with frequencies less than a certain number are filtered out (please download the full result from the table for downstream analysis).
+![image](https://user-images.githubusercontent.com/11502220/230474245-1b03c782-d044-45f7-b173-0b9496472b48.png)
+
+*  B. By moving this slider, the accumulative time section changes. The size of the accumulative time stays the same (this is controlled by the input given in the filter section, named "Interval"). In our example, we moved this to November 2022.
+
+*  C. As mentioned in the note at the bottom of the plot, users can click on the country they are interested in investigating further. In our example, we clicked on the united Kingdom. 
 
 ### 5. Plots Output
 
-![image](https://user-images.githubusercontent.com/11502220/224512815-ee0c3c52-446e-4fab-87bd-c277f0a8a089.png)
+![image](https://user-images.githubusercontent.com/11502220/230476151-07d52c54-2f9b-4788-9cae-b51bfda4103d.png)
 
-* Map will be updated when the table result gets an update.
-* Map legends display mutations in accordance with their sizes.
-* For more flexibility in map rendering, some mutations with frequencies less than a certain number are filtered out (please download the full result from the table for downstream analysis).
+* First plot shows the number of sequences with these selected mutations. The colours represent the different genes and are also shown on the x-axis legend.
+* Last plot shows the mutation development trend over time. Here the lines and dots are again colour-coded with the genes. Each mutation selected from that gene has a different shape notation.
 
 ### 6. Table Output
 
-|<kbd><img src="https://user-images.githubusercontent.com/8342780/223696193-a9959403-45d3-4eb7-8341-39cd2e86e60d.png" width="800" height="500"></kbd>|
-|-|
+![Untitled Diagram drawio(5)](https://user-images.githubusercontent.com/11502220/230477255-2bda40d8-2192-44a4-8b6f-cb9074b23261.png)
 
-**Note:** User can click export button to download the result.
+* A. Users can export the whole table as a CSV file by pressing this button.
+* B. To simplify looking through all the results, each page shows 5 rows of the table and the users can click through all the pages at the bottom.
+
 
 
 
