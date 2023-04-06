@@ -15,35 +15,35 @@ To showcase how to use the compare tool on an example, we are showing the steps 
 
 ### 2. Filter panel
 
-![image](https://user-images.githubusercontent.com/11502220/224309530-ea00c1a1-5227-433a-8b5e-a8dd26066945.png)
+![StepByStep](https://user-images.githubusercontent.com/11502220/230479092-3c566e79-570c-4086-a62f-19143d680e5b.png)
 
 * A. Choose if you want to include only "complete genomes" in the next steps or both "complete and partial genomes" (term definitions: https://www.ncbi.nlm.nih.gov/assembly/help/). In our example, we chose both complete and partial genomes.
-![image](https://user-images.githubusercontent.com/11502220/224292719-04cbe99c-2134-4ea8-a788-4406e51a713a.png)
 
-* B. Choose based on which reference genome you want to explore variants. In our example, we chose the reference genome: "MT903344.1".
+* B. Choose if you want to compare on genomic or protein level. In our example, we chose "nucleotide" level comparison.
 
-|<kbd><img src="https://user-images.githubusercontent.com/11502220/224292813-99843c91-9bd5-484f-8acf-e97648c7cb1f.png" width="200" height="200"></kbd>|
-|-|
+* C. Choose based on which reference genome you want to explore variants. In our example, we chose the reference genome: "ON563414.3".
 
-* C. Choose which genes you want included. Here all are selected per default. In our example, we are interested only in relevant genes for the APOBEC3A gene, namely "MPXV-UK_P2-076", ”MPXV-UK_P2-182”, ”MPXV-UK_P2-157”. (This is the subset used in the paper, there are definitely more relevant genes one could filter for.)
-This can be done by unselecting all genes (click on the blue button next to "Select All"). Then you can press on the text field and type "MPXV-UK_P2-076" and click on the gene, and continue searching for the other genes.
+* D. and E. are the two filter settings users can choose to compare different things from.
 
-![image](https://user-images.githubusercontent.com/11502220/224154136-4b111a29-c390-408c-9eeb-8867a2aea5cb.png)
+* F. Choose which genes you want included. Here all are selected per default.
 
-* D. Choose which genes you want included. Here all are selected per default. If you want only one gene to look at, for example, the Gene "OPG210" with importance in the immune response (as mentioned in this paper: https://pubmed.ncbi.nlm.nih.gov/35906185/), we can unselect all genes, by clicking on the blue button next to "Select All". Then you can press on the text field and type "OPG210" and click on the gene.
+* G. Choose which sequencing technologies to compare. In our example, we chose all Illumina sequencing technologies on one side and all Oxford Nanopore sequencing technologies on the other side, excluding mixed methods and other undefined methods.
 
 ![image](https://user-images.githubusercontent.com/11502220/224512541-4e0ba18c-b215-4963-aff7-f488e59fadae.png)
 
 ![image](https://user-images.githubusercontent.com/11502220/224512554-1154ec9c-f2ce-4bbf-9f28-339ec9705f2c.png)
+
+* H. Choose countries to compare.  We selected all in our example.
+
+* I. Choose Date intervals to compare samples from. We left the default setting.
+
+* J. Press the "compare" button to submit the queries.
 
 -------
 
 ### 3. Submit request
 
 The loading screen indicates that the query is currently processing and loading. 
-
-|<kbd><img src="https://user-images.githubusercontent.com/8342780/223695807-1971e8b3-3064-4a97-a722-8abd64d9441e.png" width="500" height="200"></kbd>|
-|-|
 
 ### 4. Output Section
 ![image](https://user-images.githubusercontent.com/11502220/224512596-cd3b4992-75cc-4abd-8aef-6113e1d88370.png)
